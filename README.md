@@ -82,3 +82,11 @@ Contributions are welcome! See the [contributing guidelines](CONTRIBUTING.md) to
 ## License
 
 [MIT](LICENSE)
+
+
+## 🤝 Contributing
+Issues and PRs are welcome. Search existing issues before opening a new one.
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
+See [LICENSE](LICENSE) for details.
